@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN SECTION -->
+
+    <section class="login-section">
+
+        <h2>Welcome To Pizza Hub 🍕</h2>
+
+        <input type="text" id="username" placeholder="Enter Your Name">
+
+        <button id="loginBtn">
+            Login
+        </button>
+
+        <p id="welcomeText"></p>
+
+    </section>
+
+    <!-- SLIDER -->
+
+    <section class="slider">
+
+        <div class="slides">
+            🍕 Hot & Fresh Pizza Delivered Fast
+        </div>
+
+    </section>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">🍕 Pizza Hub</h1>
+
+            <div class="menu-toggle">
+                ☰
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#menu">Menu</a></li>
+
+                <li><a href="#offers">Offers</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div class="cart">
+                🛒 Cart: <span id="cart-count">0</span>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h2>Hot & Fresh Pizza Delivered Fast</h2>
+
+            <p>Enjoy delicious cheesy pizzas at your doorstep.</p>
+
+            <a href="#payment-section">
+
+                <button>
+                    Order Now
+                </button>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- SEARCH -->
+
+    <section class="search-section">
+
+        <input type="text" id="searchInput" placeholder="Search Pizza...">
+
+    </section>
+
+    <!-- MENU SECTION -->
+
+    <section class="menu" id="menu">
+
+        <h2>Our Popular Pizzas</h2>
+
+        <div class="pizza-container">
+
+            <!-- CARD 1 -->
+
+            <div class="pizza-card">
+
+                <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3" alt="Pizza">
+
+                <h3>Margherita Pizza</h3>
+
+                <p class="price">199</p>
+
+                <div class="quantity-box">
+
+                    <button class="minus">-</button>
+
+                    <span class="quantity">1</span>
+
+                    <button class="plus">+</button>
+
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="pizza-card">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Pizza">
+
+                <h3>Pepperoni Pizza</h3>
+
+                <p class="price">299</p>
+
+                <div class="quantity-box">
+
+                    <button class="minus">-</button>
+
+                    <span class="quantity">1</span>
+
+                    <button class="plus">+</button>
+
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="pizza-card">
+
+                <img src="https://content.jdmagicbox.com/comp/barnala/z6/9999p1679.1679.190911024953.c4z6/catalogue/crispy-pizza-cafe-tapa-barnala-pizza-outlets-46mxfj9w42.jpg" alt="Pizza">
+
+                <h3>Veggie cheese pull</h3>
+
+                <p class="price">249</p>
+
+                <div class="quantity-box">
+
+                    <button class="minus">-</button>
+
+                    <span class="quantity">1</span>
+
+                    <button class="plus">+</button>
+
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+            <!-- CARD 4 -->
+
+            <div class="pizza-card">
+
+                <img src="https://www.funfoodfrolic.com/wp-content/uploads/2013/10/Veg-Pizza-2-1.jpg" alt="Pizza">
+
+                <h3>Vegetable Supreme</h3>
+
+                <p class="price">150</p>
+
+                <div class="quantity-box">
+
+                    <button class="minus">-</button>
+
+                    <span class="quantity">1</span>
+
+                    <button class="plus">+</button>
+
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+            <!-- CARD 5 -->
+
+            <div class="pizza-card">
+
+                <img src="https://i.pinimg.com/originals/2b/97/a5/2b97a521fd46c52a32805a541f0388a9.jpg?nii=t" alt="Pizza">
+
+                <h3>Chicken Pizza</h3>
+
+                <p class="price">399</p>
+
+                <div class="quantity-box">
+
+                    <button class="minus">-</button>
+
+                    <span class="quantity">1</span>
+
+                    <button class="plus">+</button>
+
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+            <!-- CARD 6 -->
+
+            <div class="pizza-card">
+
+                <img src="https://img.magnific.com/premium-psd/pizza-with-olives-tomatoes-olives-it_1268410-858.jpg?semt=ais_hybrid&w=740&q=80" alt="Pizza">
+
+                <h3>Pizza Capricciosa</h3>
+
+                <p class="price">349</p>
+
+                <div class="quantity-box">
+
+                    <button class="minus">-</button>
+
+                    <span class="quantity">1</span>
+
+                    <button class="plus">+</button>
+
+                </div>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- CHECKOUT SECTION -->
+
+    <section class="checkout-section">
+
+        <h2>Your Cart 🛒</h2>
+
+        <div id="cart-items"></div>
+
+        <h3 id="total-price">
+            Total: ₹0
+        </h3>
+
+        <!-- COUPON -->
+
+        <div class="coupon-section">
+
+            <input type="text" id="couponInput" placeholder="Enter Coupon Code">
+
+            <button id="applyCoupon">
+                Apply Coupon
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- OFFERS -->
+
+    <section class="offers" id="offers">
+
+        <h2>Special Offers 🔥</h2>
+
+        <p>Buy 1 Get 1 Free Every Friday!</p>
+
+    </section>
+
+    <!-- PAYMENT SECTION -->
+    <!-- PAYMENT SECTION -->
+
+<section class="payment-section" id="payment-section">
+
+    <h2>Place Your Order 🍕</h2>
+
+    <form class="order-form">
+
+        <input
+        type="text"
+        id="customerName"
+        placeholder="Enter Your Name"
+        required>
+
+        <input
+        type="tel"
+        id="customerPhone"
+        placeholder="Enter Phone Number"
+        required>
+
+        <textarea
+        id="customerAddress"
+        placeholder="Enter Full Delivery Address"
+        required></textarea>
+
+        <input
+        type="text"
+        id="customerPincode"
+        placeholder="Enter Pincode"
+        required>
+
+        <input
+        type="text"
+        id="customerLandmark"
+        placeholder="Nearby Landmark">
+
+        <select id="paymentMethod" required>
+
+            <option value="">
+                Select Payment Method
+            </option>
+
+            <option value="gpay">
+                Google Pay
+            </option>
+
+            <option value="cod">
+                Cash On Delivery
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Confirm Order
+        </button>
+
+    </form>
+
+    <div id="order-message"></div>
+
+</section>
+    <!-- FOOTER -->
+
+    <footer id="contact">
+
+        <p>📞 +91 9876543210</p>
+
+        <p>📧 pizzahub@gmail.com</p>
+
+        <p>© 2026 Pizza Hub</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
